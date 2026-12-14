@@ -2,3 +2,8 @@
 /windmil_efficiency/train.csv
 windmil_efficiency/train.csv
 windmil_efficiency/train.zip
+
+# Files larger than GitHub recommended size
+Classical_ML/windmil_efficiency/train.csv
+Classical_ML/Time_series_forecasting/train.csv
+INTELIPAAT/Interview/ace-the-data-science-interview-201-real-interview-questions-asked-by-faang-tech-startups-amp-wall-street-0578973839-9780578973838_compress.pdf
